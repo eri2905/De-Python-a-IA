@@ -21,6 +21,10 @@ Cada sesión incluye además un descanso de 10 minutos.
 2. Ejecuta las celdas en orden con **Shift + Enter**.
 3. Para guardar tus cambios, usa **Archivo → Guardar una copia en Drive**.
 
+## Referencias
+
+Las fuentes de la presentación de bienvenida están en [REFERENCIAS.md](REFERENCIAS.md).
+
 ## Datos
 
-`datos/titanic.csv` viene de [Material-Taller-Pandas-IA](https://github.com/eri2905/Material-Taller-Pandas-IA). Si la carpeta `datos/` no está, los notebooks descargan el archivo de GitHub.
+`datos/titanic.csv` viene de [Material-Taller-Pandas-IA](https://github.com/eri2905/Material-Taller-Pandas-IA). Si la carpeta `datos/` no está, los notebooks descargan el archivo de GitHub. El repaso de Pandas usa `nfl.csv` del mismo repositorio.
