@@ -28,6 +28,7 @@ Fuentes citadas en la presentación de bienvenida.
 
 ## Ética y regulación
 
+- Dastin, J. (2018, 10 de octubre). Amazon scraps secret AI recruiting tool that showed bias against women. *Reuters*. https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G
 - UNESCO (2021). *Recomendación sobre la ética de la inteligencia artificial*. https://digitallibrary.un.org/record/4062376/files/1416674-ES.pdf
 - OCDE (2019, actualizados en 2024). *Principios de la OCDE sobre IA*. https://oecd.ai/en/ai-principles
 - Unión Europea (2024). *Reglamento (UE) 2024/1689, Ley de Inteligencia Artificial*. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
